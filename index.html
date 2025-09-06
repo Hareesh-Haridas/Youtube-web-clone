@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youtube</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-sec-1">
+            <div class="menu-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color=white
+                    fill="none">
+                    <path d="M4 5L20 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                    <path d="M4 12L20 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                    <path d="M4 19L20 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                </svg>
+            </div>
+            <div class="youtube-icon">
+                <img src="Youtube_logo.png" alt="">
+
+            </div>
+
+            <h2>YouTube</h2>
+            <sup>IN</sup>
+
+
+        </div>
+        <div class="header-sec-2">
+            <div class="search-bar">
+                <input type="text" placeholder="Search">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color=white
+                    fill="none">
+                    <path d="M17 17L21 21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                    <path
+                        d="M19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19C15.4183 19 19 15.4183 19 11Z"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+            </div>
+            <div class="mic-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color=white
+                    fill="none">
+                    <path
+                        d="M12 1C9.23858 1 7 3.23858 7 6V11C7 13.7614 9.23858 16 12 16C14.7614 16 17 13.7614 17 11V6C17 3.23858 14.7614 1 12 1Z"
+                        stroke="currentColor" stroke-width="1.5"></path>
+                    <path
+                        d="M19 11C19 15.4183 15.4183 19 11 19M11 19C6.58172 19 3 15.4183 3 11M11 19V22M11 22H14M11 22H8"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                </svg>
+            </div>
+        </div>
+        <div class="header-sec-3">
+            <button>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color=white
+                    fill="none">
+                    <path d="M12 4V20M20 12H4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                </svg>
+                <h4 id="create-text">Create</h4>
+            </button>
+
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="white"
+                fill="none">
+                <path d="M15.5 18C15.5 19.933 13.933 21.5 12 21.5C10.067 21.5 8.5 19.933 8.5 18" stroke="white"
+                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                <path
+                    d="M19.2311 18H4.76887C3.79195 18 3 17.208 3 16.2311C3 15.762 3.18636 15.3121 3.51809 14.9803L4.12132 14.3771C4.68393 13.8145 5 13.0514 5 12.2558V9.5C5 5.63401 8.13401 2.5 12 2.5C15.866 2.5 19 5.634 19 9.5V12.2558C19 13.0514 19.3161 13.8145 19.8787 14.3771L20.4819 14.9803C20.8136 15.3121 21 15.762 21 16.2311C21 17.208 20.208 18 19.2311 18Z"
+                    stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <div class="dp"></div>
+
+        </div>
+
+    </header>
+    <div class="main-container">
+        <aside class="sidebar">
+            <div class="sidebar-buttons">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="#ffffff"
+                    fill="none">
+                    <path
+                        d="M22 10.5L12.8825 2.82207C12.6355 2.61407 12.3229 2.5 12 2.5C11.6771 2.5 11.3645 2.61407 11.1175 2.82207L2 10.5"
+                        stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <path
+                        d="M20.5 9.5V16C20.5 18.3456 20.5 19.5184 19.8801 20.3263C19.7205 20.5343 19.5343 20.7205 19.3263 20.8801C18.5184 21.5 17.3456 21.5 15 21.5V17C15 15.5858 15 14.8787 14.5607 14.4393C14.1213 14 13.4142 14 12 14C10.5858 14 9.87868 14 9.43934 14.4393C9 14.8787 9 15.5858 9 17V21.5C6.65442 21.5 5.48164 21.5 4.67372 20.8801C4.46572 20.7205 4.27954 20.5343 4.11994 20.3263C3.5 19.5184 3.5 18.3456 3.5 16V9.5"
+                        stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <h3>Home</h3>
+
+
+            </div>
+            <div class="sidebar-buttons">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="#ffffff"
+                    fill="none">
+                    <path
+                        d="M17.7001 21.3351C16.5281 21.4998 14.9996 21.4998 12.9501 21.4998H11.0501C7.01955 21.4998 5.0043 21.4998 3.75218 20.2476C2.50006 18.9955 2.50006 16.9803 2.50006 12.9498V11.0498C2.50006 7.01925 2.50006 5.00399 3.75218 3.75187C5.0043 2.49976 7.01955 2.49976 11.0501 2.49976H12.9501C16.9806 2.49976 18.9958 2.49976 20.2479 3.75187C21.5001 5.00399 21.5001 7.01925 21.5001 11.0498V12.9498C21.5001 14.158 21.5001 15.1851 21.4663 16.0648C21.4393 16.7699 21.4258 17.1224 21.1588 17.2541C20.8918 17.3859 20.5932 17.1746 19.9958 16.752L18.6501 15.7998"
+                        stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path
+                        d="M14.9453 12.3948C14.7686 13.0215 13.9333 13.4644 12.2629 14.3502C10.648 15.2064 9.8406 15.6346 9.18992 15.4625C8.9209 15.3913 8.6758 15.2562 8.47812 15.07C8 14.6198 8 13.7465 8 12C8 10.2535 8 9.38018 8.47812 8.92995C8.6758 8.74381 8.9209 8.60868 9.18992 8.53753C9.8406 8.36544 10.648 8.79357 12.2629 9.64983C13.9333 10.5356 14.7686 10.9785 14.9453 11.6052C15.0182 11.8639 15.0182 12.1361 14.9453 12.3948Z"
+                        stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"></path>
+                </svg>
+                <h3>shorts</h3>
+
+
+            </div>
+            <div class="sidebar-buttons">
+                <img src="subscriptions_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png" alt="">
+                <h3>Subscriptions</h3>
+            </div>
+            <hr style="width: 100%; margin: 10px auto; border: 0.8px solid #818181;">
+            <div class="sidebar-buttons">
+                <h3 id="you">You</h3>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="17" height="17" color="#ffffff"
+                    fill="none">
+                    <path d="M7 4L15.3306 10.0405C17.5565 11.6545 17.5565 12.3455 15.3306 13.9595L7 20" stroke="white"
+                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </div>
+            <div class="sidebar-buttons">
+                <img src="history.png" alt="">
+                <h3>History</h3>
+            </div>
+            <div class="sidebar-buttons">
+                <img src="playlist_play_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png" alt="">
+                <h3>Playlists</h3>
+            </div>
+            <div class="sidebar-buttons">
+                <img src="your_videos.png" alt="">
+                <h3>Your videos</h3>
+            </div>
+            <div class="sidebar-buttons">
+                <img src="watch_later.png" alt="">
+                <h3>Watch later</h3>
+            </div>
+            <div class="sidebar-buttons">
+                <img src="thumb_up_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png" alt="">
+                <h3>Liked videos</h3>
+            </div>
+            <hr style="width: 100%; margin: 10px auto; border: 0.8px solid #818181;">
+            <div class="sidebar-buttons">
+                <h3 id="subscriptions">Subscriptions</h3>
+            </div>
+            <div class="sidebar-buttons">
+                <div class="sub-dp">
+                    <img src="tedx.jpg" alt="">
+                </div>
+                <h3>Tedx Talks</h3>
+            </div>
+            <div class="sidebar-buttons">
+                <div class="sub-dp">
+                    <img src="Cartoon-Network-Logo-PNG.png" alt="">
+                </div>
+                <h3>Cartoon Network</h3>
+            </div>
+            <div class="sidebar-buttons">
+                <div class="sub-dp">
+                    <img src="grand-theft-auto-v-icon-24.jpg" alt="">
+                </div>
+                <h3>GTA Series Videos</h3>
+            </div>
+            <div class="sidebar-buttons">
+                <div class="sub-dp">
+                    <img src="7_clouds.png" alt="">
+                </div>
+                <h3>7clouds</h3>
+            </div>
+            <div class="sidebar-buttons">
+                <div class="sub-dp">
+                    <img src="rockstar_games.jpg" alt="">
+                </div>
+                <h3>Rockstar Games</h3>
+            </div>
+
+        </aside>
+        <main class="main-content">
+            <nav class="nav-bar">
+                <div class="nav-buttons">
+                    <h3>All</h3>
+                </div>
+                <div class="nav-buttons">
+                    <h3>Gaming</h3>
+                </div>
+                <div class="nav-buttons">
+                    <h3>Music</h3>
+                </div>
+                <div class="nav-buttons">
+                    <h3>Live</h3>
+                </div>
+                <div class="nav-buttons">
+                    <h3>Feature Phones</h3>
+                </div>
+                <div class="nav-buttons">
+                    <h3>Mixes</h3>
+                </div>
+                <div class="nav-buttons">
+                    <h3>OnePlus</h3>
+                </div>
+                <div class="nav-buttons">
+                    <h3>Tamil Cinema</h3>
+                </div>
+                <div class="nav-buttons">
+                    <h3>Web Development</h3>
+                </div>
+                <div class="nav-buttons">
+                    <h3>Mohanlal</h3>
+                </div>
+                <div class="nav-buttons">
+                    <h3>Malayalam Cinema</h3>
+                </div>
+                <div class="nav-buttons">
+                    <h3>BGMI</h3>
+                </div>
+            </nav>
+            <div class="video-section">
+                <div class="video">
+                    <div class="video-img">
+                        <img src="White and Brown India National Parks Travel Youtube Thumbnail.png" alt="">
+
+                    </div>
+                    <div class="description">
+                        <div>
+                            <img src="video-1-dp.jpg" alt="">
+                        </div>
+                        <div class="video-info">
+                            <div class="video-title">Best National Parks in India</div>
+                            <div class="channel-name">Travel India</div>
+                            <div class="channel-name">2.5k views 8 days ago</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video">
+                    <div class="video-img">
+                        <img src="video-2.png" alt="">
+                    </div>
+                    <div class="description">
+                        <div>
+                            <img src="video-2-dp.jpg" alt="">
+                        </div>
+                        <div class="video-info">
+                            <div class="video-title">Car Racing Live Stream</div>
+                            <div class="channel-name">Speedy Gaming</div>
+                            <div class="channel-name">11k views 2 days ago</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="video">
+                    <div class="video-img">
+                        <img src="video-3.png" alt="">
+                    </div>
+                    <div class="description">
+                        <div>
+                            <img src="video-3-dp.jpg" alt="">
+                        </div>
+                        <div class="video-info">
+                            <div class="video-title">Exploring Outer Space Watch Now</div>
+                            <div class="channel-name">Outer Space Explorer</div>
+                            <div class="channel-name">10M views 1 year ago</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="video">
+                    <div class="video-img">
+                        <img src="video-4.png" alt="">
+                    </div>
+                    <div class="description">
+                        <div>
+                            <img src="video-4-dp.jpg" alt="">
+                        </div>
+                        <div class="video-info">
+                            <div class="video-title">Listen Relaxing Music</div>
+                            <div class="channel-name">Music Mojo</div>
+                            <div class="channel-name">10M views 9 months ago</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="video">
+                    <div class="video-img">
+                        <img src="video-5.png" alt="">
+                    </div>
+                    <div class="description">
+                        <div>
+                            <img src="video-5-dp.jpg" alt="">
+                        </div>
+                        <div class="video-info">
+                            <div class="video-title">Best 5 Passive Income Ideas</div>
+                            <div class="channel-name">Think and Grow Rich</div>
+                            <div class="channel-name">5M views 2 year ago</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="video">
+                    <div class="video-img">
+                        <img src="video-6.png" alt="">
+                    </div>
+                    <div class="description">
+                        <div>
+                            <img src="video-6-dp.jpg" alt="">
+                        </div>
+                        <div class="video-info">
+                            <div class="video-title">Day in my life</div>
+                            <div class="channel-name">Ameego</div>
+                            <div class="channel-name">1M views 5 days ago</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
